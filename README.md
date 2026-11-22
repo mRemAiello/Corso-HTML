@@ -17,3 +17,13 @@ Ti bastano un editor di testo e un browser. Salva i file in UTF-8 con estensione
 Ogni esercizio include un risultato da verificare e una soluzione commentata. Prova prima a svolgere la consegna, poi confronta il tuo codice con la soluzione.
 
 [Manuale HTML su MDN](https://developer.mozilla.org/en-US/docs/Web/HTML) · [Validatore HTML](https://validator.w3.org/nu/)
+
+## Esempi HTML da provare
+
+La cartella [esempi](esempi/) contiene cinque pagine HTML complete, una per modulo, con immagini e file multimediali inclusi. Dopo aver scaricato o clonato il repository, puoi aprire `esempi/index.html` nel browser. Per provare anche i sottotitoli WebVTT e i frammenti di testo, avvia dalla radice del repository:
+
+```bash
+python3 -m http.server 8000
+```
+
+Apri quindi `http://localhost:8000/esempi/`. Gli esempi locali funzionano senza risorse esterne. Il lettore YouTube e i collegamenti esterni richiedono una connessione.

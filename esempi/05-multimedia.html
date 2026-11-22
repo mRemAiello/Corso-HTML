@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multimedia, SVG e icone | Corso HTML</title>
+  <meta name="description" content="Video con didascalie, audio, iframe e icona SVG.">
+  <style>
+    video, iframe { max-width: 100%; }
+    video { height: auto; }
+  </style>
+</head>
+<body>
+  <main>
+    <p>
+      <a href="index.html">
+        <svg viewBox="0 0 24 24" width="16" height="16"
+             aria-hidden="true" focusable="false">
+          <path fill="currentColor" d="M12 3 2 12h3v9h5v-6h4v6h5v-9h3z"/>
+        </svg>
+        Tutti gli esempi
+      </a>
+    </p>
+    <h1>Multimedia, SVG e icone</h1>
+    <h2>Video con didascalie</h2>
+    <p>Per provare le didascalie, apri questa pagina dal server HTTP locale.</p>
+    <video controls preload="metadata" width="640" height="360" poster="media/ingresso.png">
+      <source src="media/segnale.mp4" type="video/mp4">
+      <track kind="captions" src="media/segnale-it.vtt" srclang="it"
+             label="Italiano" default>
+    </video>
+
+    <h2>Versione audio</h2>
+    <audio controls preload="none" src="media/segnale.mp3"></audio>
+    <p><a href="#trascrizione">Leggi la descrizione del suono</a></p>
+    <h3 id="trascrizione">Descrizione del suono</h3>
+    <p>[Tono breve] Seguono tre secondi di silenzio.</p>
+
+    <h2>Orari in un iframe</h2>
+    <iframe src="orari.html" title="Orari della biblioteca" width="640" height="420"
+            loading="lazy" sandbox="allow-top-navigation-by-user-activation"></iframe>
+    <p><a href="orari.html">Apri la pagina degli orari</a></p>
+
+    <h2>Video YouTube incorporato</h2>
+    <p>Apri il riquadro per visualizzare il lettore esterno. Serve una connessione a Internet.</p>
+    <details>
+      <summary>Mostra il lettore YouTube</summary>
+      <iframe src="https://www.youtube-nocookie.com/embed/M7lc1UVf-VE"
+              title="YouTube Developers Live: demo del lettore YouTube"
+              width="560" height="315" loading="lazy" allowfullscreen></iframe>
+    </details>
+    <p><a href="https://www.youtube.com/watch?v=M7lc1UVf-VE">Guarda la demo su YouTube</a></p>
+  </main>
+</body>
+</html>

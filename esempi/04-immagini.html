@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Immagini e galleria | Corso HTML</title>
+  <meta name="description" content="Galleria responsive e pianta interattiva della biblioteca.">
+  <style>
+    picture img { max-width: 100%; height: auto; }
+    .pianta { overflow-x: auto; }
+    h1 { background: #f0f5ee url("media/trama.svg") repeat; padding: 0.5em; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="index.html">Tutti gli esempi</a></p>
+    <h1>Immagini della biblioteca</h1>
+    <figure>
+      <picture>
+        <source media="(max-width: 600px)" srcset="media/ingresso-dettaglio.png">
+        <source type="image/webp" srcset="media/ingresso.webp">
+        <img src="media/ingresso.png" alt="Facciata con porta verde e insegna Biblioteca"
+             width="640" height="360">
+      </picture>
+      <figcaption>Illustrazione originale dell’ingresso da via delle Betulle.</figcaption>
+    </figure>
+
+    <h2>Pianta interattiva</h2>
+    <p>Seleziona una zona della pianta o uno dei collegamenti sotto l’immagine.</p>
+    <div class="pianta">
+      <img src="media/pianta.svg" alt="Pianta con prestiti a sinistra e sala lettura a destra"
+           width="320" height="160" usemap="#servizi" loading="lazy">
+      <map name="servizi">
+        <area shape="rect" coords="16,25,144,135" href="#prestiti" alt="Banco prestiti">
+        <area shape="circle" coords="231,80,54" href="#lettura" alt="Sala lettura">
+      </map>
+    </div>
+    <ul>
+      <li><a href="#prestiti">Banco prestiti</a></li>
+      <li><a href="#lettura">Sala lettura</a></li>
+    </ul>
+
+    <h2 id="prestiti">Banco prestiti</h2>
+    <p>Ritira e restituisci i libri al piano terra.</p>
+    <h2 id="lettura">Sala lettura</h2>
+    <p>La sala è aperta durante gli orari della biblioteca.</p>
+  </main>
+</body>
+</html>
