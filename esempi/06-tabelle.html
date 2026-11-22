@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tabelle HTML | Corso HTML</title>
+  <link rel="stylesheet" href="stili-corso.css">
+</head>
+<body>
+  <main>
+    <p><a href="index.html">Tutti gli esempi</a></p>
+    <h1>Tabelle della biblioteca</h1>
+    <table id="turni">
+      <caption>Turni della sala lettura</caption>
+      <colgroup span="2" style="background: #edf5f0"></colgroup>
+      <thead>
+        <tr><th colspan="2" scope="colgroup">Fasce orarie di sabato</th></tr>
+        <tr><th scope="col">Sala</th><th scope="col">Inizio</th></tr>
+      </thead>
+      <tbody>
+        <tr><th rowspan="2" scope="rowgroup">Sala lettura</th><td>10:00</td></tr>
+        <tr><td>15:00</td></tr>
+      </tbody>
+    </table>
+
+    <div class="scorrimento" role="region" aria-labelledby="titolo-posti" tabindex="0">
+      <table id="posti">
+        <caption id="titolo-posti">Posti disponibili per attività</caption>
+        <colgroup>
+          <col>
+          <col style="background: #edf5f0">
+        </colgroup>
+        <thead>
+          <tr><th scope="col">Attività</th><th scope="col">Posti</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Lettura</th><td>12</td></tr>
+          <tr><th scope="row">Fumetti</th><td>8</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><th scope="row">Totale</th><td>20</td></tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <table>
+      <caption>Eventi e dettagli</caption>
+      <thead><tr><th scope="col">Evento</th><th scope="col">Dettagli</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row">Lettura</th>
+          <td>
+            <table>
+              <caption>Posti per fascia</caption>
+              <tbody>
+                <tr><th scope="row">10:00</th><td>5 posti</td></tr>
+                <tr><th scope="row">15:00</th><td>7 posti</td></tr>
+              </tbody>
+            </table>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Debug HTML | Corso HTML</title>
+  <link rel="stylesheet" href="stili-corso.css">
+</head>
+<body>
+  <main>
+    <p><a href="index.html">Tutti gli esempi</a></p>
+    <h1>Debug con Chrome DevTools</h1>
+    <p>Ispeziona la tabella e cerca il <code>tbody</code> aggiunto dal browser.</p>
+    <table>
+      <caption>Orari</caption>
+      <tr><th scope="row">Sabato</th><td>10–18</td></tr>
+    </table>
+    <pre><code>&lt;table&gt;
+  &lt;caption&gt;Orari&lt;/caption&gt;
+  &lt;tr&gt;&lt;th scope="row"&gt;Sabato&lt;/th&gt;&lt;td&gt;10–18&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+    <p>In Console, confronta i risultati di <code>document.querySelectorAll('table &gt; tr').length</code>
+      e <code>document.querySelectorAll('table &gt; tbody &gt; tr').length</code>.</p>
+    <p>Ispeziona il campo e cerca il suo nome nel pannello Accessibilità.</p>
+    <label for="cerca">Cerca nel catalogo</label>
+    <input id="cerca" type="search">
+  </main>
+</body>
+</html>

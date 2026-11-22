@@ -190,4 +190,4 @@ Quando un’icona accompagna un’etichetta visibile che esprime già l’azione
 </html>
 ~~~
 
-[Indice del corso](../README.md)
+[Indice del corso](../README.md) · [Tabelle HTML](06-tabelle.md)

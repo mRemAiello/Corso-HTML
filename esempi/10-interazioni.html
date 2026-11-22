@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eventi e trascinamento | Corso HTML</title>
+  <link rel="stylesheet" href="stili-corso.css">
+</head>
+<body>
+  <main>
+    <p><a href="index.html">Tutti gli esempi</a></p>
+    <h1>Eventi e trascinamento</h1>
+    <p>Trascina il titolo nella cesta oppure usa il pulsante.</p>
+    <ul id="catalogo">
+      <li id="romanzo" data-codice-libro="R12" draggable="true">Il barone rampante</li>
+    </ul>
+    <button type="button" id="aggiungi">Aggiungi alla cesta</button>
+    <h2 id="titolo-cesta">Cesta</h2>
+    <ul id="cesta" aria-labelledby="titolo-cesta"></ul>
+    <p id="stato" role="status"></p>
+    <button type="button" id="ripristina" disabled>Rimetti nel catalogo</button>
+    <p><a href="10-email.html">Apri il template della newsletter</a></p>
+  </main>
+  <script>
+    const catalogo = document.querySelector('#catalogo');
+    const libro = document.querySelector('#romanzo');
+    const cesta = document.querySelector('#cesta');
+    const stato = document.querySelector('#stato');
+    const aggiungi = document.querySelector('#aggiungi');
+    const ripristina = document.querySelector('#ripristina');
+
+    function spostaNellaCesta() {
+      if (libro.parentElement === cesta) return;
+      const spostaFocus = document.activeElement === aggiungi;
+      cesta.append(libro);
+      stato.textContent = 'Libro ' + libro.dataset.codiceLibro + ' aggiunto alla cesta.';
+      ripristina.disabled = false;
+      if (spostaFocus) ripristina.focus();
+      aggiungi.disabled = true;
+    }
+
+    aggiungi.addEventListener('click', spostaNellaCesta);
+    ripristina.addEventListener('click', () => {
+      catalogo.append(libro);
+      stato.textContent = 'Libro rimesso nel catalogo.';
+      aggiungi.disabled = false;
+      aggiungi.focus();
+      ripristina.disabled = true;
+    });
+    libro.addEventListener('dragstart', (evento) => {
+      evento.dataTransfer.setData('text/plain', libro.id);
+      evento.dataTransfer.effectAllowed = 'move';
+    });
+    cesta.addEventListener('dragover', (evento) => evento.preventDefault());
+    cesta.addEventListener('drop', (evento) => {
+      evento.preventDefault();
+      if (evento.dataTransfer.getData('text/plain') === libro.id) spostaNellaCesta();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layout e accessibilità | Corso HTML</title>
+  <link rel="stylesheet" href="stili-corso.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Salta al contenuto</a>
+  <header>
+    <p>Biblioteca di quartiere</p>
+    <nav aria-label="Esempi">
+      <a href="index.html">Tutti gli esempi</a>
+      <a href="09-layout-accessibilita.html" aria-current="page">Layout e accessibilità</a>
+    </nav>
+  </header>
+  <main id="contenuto" tabindex="-1">
+    <h1>Prossima lettura</h1>
+    <div class="griglia">
+      <article class="scheda">
+        <h2>Lettura ad alta voce</h2>
+        <p>Porta un brano da condividere. L’ingresso è <span lang="en">free</span>, gratuito.</p>
+        <details>
+          <summary>Cosa portare</summary>
+          <p>Un quaderno o una copia del brano.</p>
+        </details>
+      </article>
+      <aside class="scheda">
+        <h2>Come arrivare</h2>
+        <p>Via delle Betulle 8<br>Ingresso dal cortile.</p>
+        <p><a href="orari.html">Consulta gli orari</a></p>
+      </aside>
+    </div>
+    <hr>
+    <section>
+      <h2>Presentazione accessibile</h2>
+      <p><a href="05-multimedia.html#trascrizione">Leggi la descrizione del suono</a></p>
+    </section>
+  </main>
+  <footer><p>Biblioteca di quartiere</p></footer>
+</body>
+</html>

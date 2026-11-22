@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Progetto finale | Corso HTML</title>
+  <link rel="stylesheet" href="stili-corso.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Salta al contenuto</a>
+  <header>
+    <nav aria-label="Biblioteca">
+      <ul>
+        <li><a href="index.html">Tutti gli esempi</a></li>
+        <li><a href="orari.html">Orari</a></li>
+        <li><a href="05-multimedia.html">Video e audio</a></li>
+        <li><a href="11-progetto-finale.html" aria-current="page">Prenota una lettura</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenuto" tabindex="-1">
+    <h1>Prenota una lettura</h1>
+    <div class="griglia">
+      <section class="scheda">
+        <h2>Iscrizione</h2>
+        <p id="istruzioni">Usa un indirizzo fittizio. La conferma è dimostrativa.</p>
+        <form id="prenota" method="post" aria-describedby="istruzioni">
+          <p><label for="email">Email (obbligatoria)</label><br>
+            <input id="email" type="email" name="email" autocomplete="email" required></p>
+          <p><label for="turno">Turno (obbligatorio)</label><br>
+            <select id="turno" name="turno" required>
+              <option value="">Scegli un turno</option>
+              <option value="10:00">Sabato alle 10:00</option>
+              <option value="15:00">Sabato alle 15:00</option>
+            </select></p>
+          <button type="submit" disabled>Simula prenotazione</button>
+        </form>
+        <noscript><p>La simulazione richiede JavaScript.</p></noscript>
+        <p id="esito" role="status"></p>
+      </section>
+
+      <section class="scheda">
+        <h2>Orari e disponibilità</h2>
+        <table>
+          <caption>Turni del sabato</caption>
+          <thead><tr><th scope="col">Inizio</th><th scope="col">Posti</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">10:00</th><td>5</td></tr>
+            <tr><th scope="row">15:00</th><td>7</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+  </main>
+  <footer><p>Biblioteca di quartiere</p></footer>
+  <script>
+    const modulo = document.querySelector('#prenota');
+    modulo.addEventListener('submit', (evento) => {
+      evento.preventDefault();
+      const turno = new FormData(modulo).get('turno');
+      document.querySelector('#esito').textContent =
+        'Simulazione completata per sabato alle ' + turno + '.';
+    });
+    modulo.querySelector('button[type="submit"]').disabled = false;
+  </script>
+</body>
+</html>

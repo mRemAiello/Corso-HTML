@@ -1,0 +1,28 @@
+body {
+  margin: 1rem auto;
+  padding-inline: 1rem;
+  max-width: 58rem;
+  font: 1rem/1.6 system-ui, sans-serif;
+  color: #182725;
+  background: #fff;
+  overflow-wrap: anywhere;
+}
+
+a { color: #14574e; }
+:focus-visible { outline: 3px solid #784714; outline-offset: 3px; }
+fieldset { min-inline-size: 0; margin: 1rem 0; }
+input, select, textarea, button { font: inherit; max-width: 100%; box-sizing: border-box; }
+button { min-height: 2.75rem; }
+table { border-collapse: collapse; margin-block: 1rem; }
+caption { font-weight: bold; text-align: start; }
+th, td { border: 1px solid #576460; padding: 0.4rem 0.65rem; text-align: start; }
+.scorrimento, pre { overflow-x: auto; }
+.scheda { padding: 1rem; background: #edf5f0; }
+.scheda > :first-child { margin-top: 0; }
+.griglia { display: grid; gap: 1rem; }
+.skip { display: inline-block; margin-bottom: 0.5rem; }
+#cesta { min-height: 4rem; border: 2px dashed #576460; padding: 0.75rem 0.75rem 0.75rem 2rem; }
+
+@media (min-width: 48rem) {
+  .griglia { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+}

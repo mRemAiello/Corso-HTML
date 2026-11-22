@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moduli HTML | Corso HTML</title>
+  <link rel="stylesheet" href="stili-corso.css">
+</head>
+<body>
+  <main>
+    <p><a href="index.html">Tutti gli esempi</a></p>
+    <h1>Moduli della biblioteca</h1>
+    <h2 id="ricerca">Ricerca nel catalogo</h2>
+    <form action="08-moduli.html#ricerca" method="get">
+      <p><label for="titolo">Titolo del libro (obbligatorio)</label>
+        <input id="titolo" name="titolo" type="search" required></p>
+      <p><label for="sezione">Sezione</label>
+        <select id="sezione" name="sezione">
+          <option value="tutte">Tutte</option>
+          <option value="ragazzi">Ragazzi</option>
+          <option value="adulti">Adulti</option>
+        </select></p>
+      <button type="submit">Cerca nel catalogo</button>
+    </form>
+
+    <h2 id="prenotazione">Prenotazione dimostrativa</h2>
+    <p id="istruzioni">Usa dati fittizi. La demo raccoglie i campi nel browser e mostra solo i loro nomi.</p>
+    <form id="demo" method="post" enctype="multipart/form-data" aria-describedby="istruzioni">
+      <input type="hidden" name="evento" value="lettura">
+      <p><label for="nome">Nome</label> <input id="nome" type="text" name="nome" autocomplete="name"></p>
+      <p><label for="email">Email (obbligatoria)</label>
+        <input id="email" type="email" name="email" autocomplete="email" required></p>
+      <p><label for="tel">Telefono</label> <input id="tel" type="tel" name="telefono" autocomplete="tel"></p>
+      <p><label for="posti">Numero di posti</label>
+        <input id="posti" type="number" name="posti" min="1" max="4" step="1" value="1"></p>
+      <p><label for="data">Data e ora</label> <input id="data" type="datetime-local" name="data"></p>
+      <fieldset>
+        <legend>Sessione (obbligatoria)</legend>
+        <label><input type="radio" name="sessione" value="mattina" required> Mattina</label>
+        <label><input type="radio" name="sessione" value="pomeriggio"> Pomeriggio</label>
+      </fieldset>
+      <fieldset>
+        <legend>Interessi</legend>
+        <label><input type="checkbox" name="tema" value="romanzi"> Romanzi</label>
+        <label><input type="checkbox" name="tema" value="fumetti"> Fumetti</label>
+      </fieldset>
+      <p><label for="sede">Sede preferita</label> <input id="sede" name="sede" list="sedi"></p>
+      <datalist id="sedi"><option value="Centro"></option><option value="Nord"></option></datalist>
+      <p><label for="allegato">Locandina PNG o JPEG (facoltativa)</label>
+        <input id="allegato" type="file" name="locandina" accept="image/png,image/jpeg"></p>
+      <p><label for="nota">Note</label><br>
+        <textarea id="nota" name="nota" rows="3" maxlength="200"></textarea></p>
+      <button type="submit" disabled>Simula prenotazione</button>
+    </form>
+    <noscript><p>La simulazione richiede JavaScript.</p></noscript>
+    <p id="esito" role="status"></p>
+
+    <h2>Altri controlli</h2>
+    <p><label for="password">Password di prova (campo isolato)</label>
+      <input id="password" type="password"></p>
+    <p><label for="colore">Colore della tessera</label> <input id="colore" type="color" value="#2c6155"></p>
+    <p><label for="volume">Volume di prova</label>
+      <input id="volume" type="range" min="0" max="10" value="4">
+      <output for="volume" id="livello">4</output></p>
+    <p><label for="letture">Obiettivo di lettura</label>
+      <progress id="letture" max="10" value="4">4 su 10</progress></p>
+    <p><label for="occupazione">Posti occupati</label>
+      <meter id="occupazione" min="0" max="20" value="12">12 su 20</meter></p>
+  </main>
+  <script>
+    const modulo = document.querySelector('#demo');
+    modulo.addEventListener('submit', (evento) => {
+      evento.preventDefault();
+      const campi = [...new Set(new FormData(modulo).keys())];
+      document.querySelector('#esito').textContent =
+        'Simulazione completata. Campi raccolti: ' + campi.join(', ') + '.';
+    });
+    modulo.querySelector('button[type="submit"]').disabled = false;
+
+    const volume = document.querySelector('#volume');
+    volume.addEventListener('input', () => {
+      document.querySelector('#livello').value = volume.value;
+    });
+  </script>
+</body>
+</html>
