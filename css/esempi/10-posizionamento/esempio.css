@@ -1,0 +1,4 @@
+.notizia { display: flow-root; border: 1px solid #87929d; padding: .75rem; }
+figure { float: inline-start; position: relative; inline-size: min(45%, 14rem); margin: 0 .75rem .25rem 0; }
+figure img { display: block; inline-size: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+figcaption { position: absolute; z-index: 1; inset-inline: 0; inset-block-end: 0; background: #182b38; color: #fff; font-size: .85rem; }

@@ -1,0 +1,7 @@
+.azione { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) {
+  .scheda { animation: comparsa 250ms ease-out; }
+  .azione { transition: transform 180ms ease-out; }
+  .azione:is(:hover, :focus-visible) { transform: translateY(-.15rem); }
+}
+@keyframes comparsa { from { opacity: .3; transform: translateY(.3rem); } to { opacity: 1; transform: translateY(0); } }

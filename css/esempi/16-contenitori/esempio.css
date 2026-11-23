@@ -1,0 +1,6 @@
+.zona { container: zona / inline-size; margin-block: 1rem; }
+.zona-stretta { max-inline-size: 18rem; }
+.scheda { padding: .75rem; border: 1px solid #87929d; }
+@container zona (min-width: 26rem) {
+  .scheda { display: grid; grid-template-columns: 1fr 2fr; align-items: baseline; gap: 1rem; }
+}

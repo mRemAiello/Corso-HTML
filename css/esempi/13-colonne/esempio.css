@@ -1,0 +1,3 @@
+.bollettino { columns: 3 15rem; column-gap: 2rem; column-rule: 1px solid #87929d; }
+.bollettino section { break-inside: avoid; padding-block-end: .5rem; }
+.bollettino h2 { margin-block-start: 0; }

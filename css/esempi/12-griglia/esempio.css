@@ -1,0 +1,5 @@
+.galleria { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 1rem; align-items: start; }
+.galleria article { border: 1px solid #87929d; padding: .75rem; }
+@supports (display: grid-lanes) {
+  .galleria { display: grid-lanes; }
+}

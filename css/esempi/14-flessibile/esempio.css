@@ -1,0 +1,2 @@
+.servizi { display: flex; flex-wrap: wrap; gap: .75rem; padding: 0; }
+.servizi li { flex: 1 1 12rem; list-style-position: inside; border: 1px solid #87929d; padding: .5rem; }

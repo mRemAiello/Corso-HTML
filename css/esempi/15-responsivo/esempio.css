@@ -1,0 +1,5 @@
+.layout { display: grid; gap: 1rem; }
+.layout aside { border: 1px solid #87929d; padding-inline: .75rem; }
+@media (min-width: 42rem) {
+  .layout { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+}

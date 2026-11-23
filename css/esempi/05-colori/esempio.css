@@ -1,0 +1,19 @@
+:root {
+  color-scheme: light dark;
+  --pagina: #f2faf6;
+  --superficie: #fff;
+  --testo: #172d26;
+  --accento: #006855;
+}
+@supports (color: oklch(45% .10 174)) {
+  :root { --accento: oklch(45% .10 174); }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root { --pagina: #101d18; --superficie: #20342a; --testo: #eefbf4; --accento: #a4efd4; }
+}
+body { background-color: var(--pagina); color: var(--testo); }
+.scheda { padding: 1rem; background-color: var(--superficie); border: 1px solid var(--accento); border-radius: .75rem; box-shadow: 0 .25rem .8rem rgb(0 0 0 / .18); }
+.scheda h2 { background-image: linear-gradient(90deg, var(--accento), transparent); background-position: bottom; background-size: 100% 2px; background-repeat: no-repeat; padding-block-end: .5rem; }
+.scheda a { color: var(--accento); }
+.scheda a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }

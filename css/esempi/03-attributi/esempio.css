@@ -1,0 +1,3 @@
+[aria-current="page"] { font-weight: bold; background: #fff2c7; }
+[download] { text-decoration-style: double; }
+[href^="https://"] { border-block-end: 2px solid currentColor; }

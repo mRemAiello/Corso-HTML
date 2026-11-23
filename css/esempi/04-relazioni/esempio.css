@@ -1,0 +1,4 @@
+.agenda > li:first-child { background: #fff2c7; }
+.gruppo::before { content: "✦ "; color: #645114; }
+a:focus-visible { outline: 3px solid #145c9e; outline-offset: 3px; }
+h2 + p { border-inline-start: 3px solid; padding-inline-start: .5rem; }

@@ -1,0 +1,7 @@
+a { color: #135891; text-underline-offset: .2em; }
+a:focus-visible, .tabella:focus-visible { outline: 2px solid #135891; outline-offset: 3px; }
+li::marker { color: #176653; }
+.tabella { overflow-x: auto; }
+table { inline-size: 100%; border-collapse: collapse; }
+caption { font-weight: bold; }
+th, td { border: 1px solid #87929d; padding: .5rem; text-align: start; }

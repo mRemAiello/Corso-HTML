@@ -33,3 +33,7 @@ python3 -m http.server 8000
 ```
 
 Apri quindi `http://localhost:8000/esempi/`. Gli esempi locali funzionano senza risorse esterne. Il lettore YouTube e i collegamenti esterni richiedono una connessione.
+
+## Corso CSS
+
+Il [corso CSS](css/README.md) riprende il progetto della biblioteca con guide per docente e studente, esempi interattivi nel browser e 15 esercizi.

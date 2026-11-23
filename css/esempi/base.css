@@ -1,0 +1,12 @@
+/* Stili comuni alle pagine del laboratorio. */
+body {
+  max-inline-size: 68rem;
+  margin: 1rem auto;
+  padding-inline: 1rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+a:focus-visible {
+  outline-offset: 3px;
+}

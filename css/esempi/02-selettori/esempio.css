@@ -1,0 +1,5 @@
+* { box-sizing: border-box; }
+p { color: #253b52; }
+h2, p { margin-block: .75rem; }
+.novita { background: #fff2c7; }
+#incontro { border-block-end: 2px solid currentColor; }
