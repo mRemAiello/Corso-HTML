@@ -1,11 +1,13 @@
 <!doctype html>
 <html lang="it">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Progetto finale | Corso HTML</title>
   <link rel="stylesheet" href="stili-corso.css">
 </head>
+
 <body>
   <a class="skip" href="#contenuto">Salta al contenuto</a>
   <header>
@@ -26,16 +28,20 @@
         <p id="istruzioni">Usa un indirizzo fittizio. La conferma è dimostrativa.</p>
         <form id="prenota" method="post" aria-describedby="istruzioni">
           <p><label for="email">Email (obbligatoria)</label><br>
-            <input id="email" type="email" name="email" autocomplete="email" required></p>
+            <input id="email" type="email" name="email" autocomplete="email" required>
+          </p>
           <p><label for="turno">Turno (obbligatorio)</label><br>
             <select id="turno" name="turno" required>
               <option value="">Scegli un turno</option>
               <option value="10:00">Sabato alle 10:00</option>
               <option value="15:00">Sabato alle 15:00</option>
-            </select></p>
+            </select>
+          </p>
           <button type="submit" disabled>Simula prenotazione</button>
         </form>
-        <noscript><p>La simulazione richiede JavaScript.</p></noscript>
+        <noscript>
+          <p>La simulazione richiede JavaScript.</p>
+        </noscript>
         <p id="esito" role="status"></p>
       </section>
 
@@ -43,19 +49,33 @@
         <h2>Orari e disponibilità</h2>
         <table>
           <caption>Turni del sabato</caption>
-          <thead><tr><th scope="col">Inizio</th><th scope="col">Posti</th></tr></thead>
+          <thead>
+            <tr>
+              <th scope="col">Inizio</th>
+              <th scope="col">Posti</th>
+            </tr>
+          </thead>
           <tbody>
-            <tr><th scope="row">10:00</th><td>5</td></tr>
-            <tr><th scope="row">15:00</th><td>7</td></tr>
+            <tr>
+              <th scope="row">10:00</th>
+              <td>5</td>
+            </tr>
+            <tr>
+              <th scope="row">15:00</th>
+              <td>7</td>
+            </tr>
           </tbody>
         </table>
       </section>
     </div>
   </main>
-  <footer><p>Biblioteca di quartiere</p></footer>
+  <footer>
+    <p>Biblioteca di quartiere</p>
+  </footer>
   <script>
     const modulo = document.querySelector('#prenota');
-    modulo.addEventListener('submit', (evento) => {
+    modulo.addEventListener('submit', (evento) =>
+    {
       evento.preventDefault();
       const turno = new FormData(modulo).get('turno');
       document.querySelector('#esito').textContent =
@@ -64,4 +84,5 @@
     modulo.querySelector('button[type="submit"]').disabled = false;
   </script>
 </body>
+
 </html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="it">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Flexbox - Corso HTML</title>
+</head>
+
+<body>
+    <main>
+
+        <div
+            style="max-width: 1440px; margin-left: auto; margin-right: auto; background-color: #0E4367; padding:50px; border-radius: 12px; display:flex; flex-direction: row; gap: 50px; align-items: flex-start; justify-content: center;">
+
+            <div style="padding:0; display:flex; flex-direction: column; gap: 10px; color:white;">
+
+                <h2 style="margin: 0">Prenota un appuntamento</h2>
+                <form id="demo" method="post" enctype="multipart/form-data" aria-describedby="istruzioni">
+
+                    <input type="hidden" name="evento" value="lettura">
+
+                    <p>
+                        <input id="nome" type="text" name="nome" autocomplete="name">
+                    </p>
+
+                    <p>
+                        <input id="email" type="email" name="email" autocomplete="email" required>
+                    </p>
+
+                    <p>
+                        <input id="tel" type="tel" name="telefono" autocomplete="tel">
+                    </p>
+
+                    <button type="submit" disabled>Prenota appuntamento</button>
+
+                </form>
+
+            </div>
+
+            <div
+                style="background-color:#073552; padding:30px; display:flex; flex-direction: column; gap: 10px; color:white; border-radius: 9px;">
+
+                <h2 style="margin:0">Contatti</h2>
+                <p style="margin-top: 0; margin-bottom: 10px">
+                    Contatta il professionista. <br />
+                    Di seguito trovi tutti i riferimenti per contattarmi. <br />
+                    Ti aspetto!
+                </p>
+
+                <div style="display:flex; gap: 10px; justify-content: flex-start; align-items: center;">
+                    <img src="media/whatsapp.png" width="30" height="30" />
+                    <p>+39 0000000 1</p>
+                </div>
+
+                <div style="display:flex; gap: 10px; justify-content: flex-start; align-items: center;">
+                    <img src="media/whatsapp.png" width="30" height="30" />
+                    <p>+39 0000000 1</p>
+                </div>
+
+                <div style="display:flex; gap: 10px; justify-content: flex-start; align-items: center;">
+                    <a href="+39"><img src="media/whatsapp.png" width="30" height="30" /></a>
+                    <a href="+39">
+                        <p>+39 0000000 1</p>
+                    </a>
+                </div>
+
+                <div style="display:flex; gap: 10px; justify-content: flex-start; align-items: center;">
+                    <img src="media/whatsapp.png" width="30" height="30" />
+                    <p>+39 0000000 1</p>
+                </div>
+
+                <div style="display:flex; gap: 10px; justify-content: flex-start; align-items: center;">
+                    <img src="media/whatsapp.png" width="30" height="30" />
+                    <p>+39 0000000 1</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+</body>
+
+</html>
