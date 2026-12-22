@@ -5,15 +5,60 @@
   --testo: #172d26;
   --accento: #006855;
 }
-@supports (color: oklch(45% .10 174)) {
-  :root { --accento: oklch(45% .10 174); }
+@supports (color: oklch(45% 0.1 174)) {
+  :root {
+    --accento: oklch(45% 0.1 174);
+  }
 }
 
 @media (prefers-color-scheme: dark) {
-  :root { --pagina: #101d18; --superficie: #20342a; --testo: #eefbf4; --accento: #a4efd4; }
+  :root {
+    --pagina: #101d18;
+    --superficie: #20342a;
+    --testo: #eefbf4;
+    --accento: #a4efd4;
+  }
 }
-body { background-color: var(--pagina); color: var(--testo); }
-.scheda { padding: 1rem; background-color: var(--superficie); border: 1px solid var(--accento); border-radius: .75rem; box-shadow: 0 .25rem .8rem rgb(0 0 0 / .18); }
-.scheda h2 { background-image: linear-gradient(90deg, var(--accento), transparent); background-position: bottom; background-size: 100% 2px; background-repeat: no-repeat; padding-block-end: .5rem; }
-.scheda a { color: var(--accento); }
-.scheda a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+body {
+  background-color: var(--pagina);
+  color: var(--testo);
+}
+h2 {
+  text-align: center;
+}
+.scheda {
+  padding: 1rem;
+  background-color: var(--superficie);
+  border: 2px solid var(--accento);
+  border-radius: 0.75rem;
+  box-shadow: 0 0.25rem 0.8rem rgb(0 0 0 / 0.18);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  flex-basis: 0;
+  gap: 0.5rem;
+}
+.scheda h2 {
+  background-image: linear-gradient(90deg, var(--accento), transparent);
+  background-position: bottom;
+  background-size: 100% 1px;
+  background-repeat: no-repeat;
+  text-align: left;
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-block-end: 0.5rem;
+  padding-block-end: 0.5rem;
+}
+.scheda p,
+.scheda a {
+  margin: 0;
+}
+.scheda a {
+  color: var(--accento);
+  align-self: flex-start;
+  font-weight: bold;
+}
+.scheda a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}

@@ -1,69 +1,86 @@
 <!doctype html>
 <html lang="it">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contatti con CSS Grid - Corso HTML</title>
-  <style>
-    body {
-      max-width: 48rem;
-      margin: 2rem auto;
-      padding: 0 1rem;
-      font: 1rem/1.5 system-ui, sans-serif;
-      color: #073552;
-    }
-
-    .contatti {
-      display: grid;
-      /* Due colonne dividono in parti uguali lo spazio disponibile. */
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1rem;
-    }
-
-    section {
-      background: #eaf3f9;
-      padding: 1.25rem;
-      border-radius: 12px;
-      overflow-wrap: anywhere;
-    }
-
-    h2 { margin: 0 0 .5rem; }
-    a { color: inherit; }
-
-    .orari {
-      /* Dalla prima all'ultima linea della griglia. */
-      grid-column: 1 / -1;
-      background: #0e4367;
-      color: white;
-    }
-
-    @media (max-width: 36rem) {
-      .contatti {
-        grid-template-columns: 1fr;
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contatti con CSS Grid - Corso HTML</title>
+    <style>
+      body {
+        max-width: 48rem;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        font:
+          1rem/1.5 system-ui,
+          sans-serif;
+        color: #073552;
       }
-    }
-  </style>
-</head>
-<body>
-  <main>
-    <a href="index.html">Indice degli esempi</a>
-    <h1>Contatti con CSS Grid</h1>
-    <p>Ridimensiona la finestra per passare da due colonne a una.
-      La scheda degli orari occupa sempre tutta la riga grazie a <code>grid-column: 1 / -1</code>.</p>
-    <div class="contatti">
-      <section>
-        <h2>Telefono</h2>
-        <a href="tel:+390000000000">+39 000 000 0000</a>
-      </section>
-      <section>
-        <h2>Email</h2>
-        <a href="mailto:studio@example.com">studio@example.com</a>
-      </section>
-      <section class="orari">
-        <h2>Orari di ricevimento</h2>
-        Dal lunedì al venerdì, dalle 9 alle 18 su appuntamento.
-      </section>
-    </div>
-  </main>
-</body>
+
+      section {
+        background: #eaf3f9;
+        padding: 1.25rem;
+        border-radius: 16px;
+        overflow-wrap: anywhere;
+      }
+
+      h2 {
+        margin: 0 0 0.5rem;
+      }
+
+      a {
+        color: inherit;
+        font-weight: bold;
+        text-decoration: none;
+      }
+
+      .contatti {
+        display: grid;
+        /* Due colonne dividono in parti uguali lo spazio disponibile. */
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+      }
+
+      .orari {
+        /* Dalla prima all'ultima linea della griglia. */
+        grid-column: 1 / -1;
+        background: #0e4367;
+        color: white;
+      }
+
+      @media (max-width: 36rem) {
+        .contatti {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <main>
+      <a href="index.html">Indice degli esempi</a>
+
+      <h1>Contatti con CSS Grid</h1>
+
+      <p>
+        Ridimensiona la finestra per passare da due colonne a una. La scheda
+        degli orari occupa sempre tutta la riga grazie a
+        <code>grid-column: 1 / -1</code>.
+      </p>
+
+      <div class="contatti">
+        <section>
+          <h2>Telefono</h2>
+          <a href="tel:+390000000000">+39 000 000 0000</a>
+        </section>
+        <section>
+          <h2>Email</h2>
+          <a href="mailto:studio@example.com">studio@example.com</a>
+        </section>
+        <section class="orari">
+          <h2>Orari di ricevimento</h2>
+          Dal lunedì al venerdì, dalle 9 alle 18 su appuntamento.
+        </section>
+      </div>
+      
+    </main>
+  </body>
 </html>
